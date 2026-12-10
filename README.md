@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Daksh Bisht 👋
 
-<!--
-**db22792/db22792** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Class 11 Commerce student and builder from Kharghar, Navi Mumbai. I build websites and apps for India.**
 
-Here are some ideas to get you started:
+## 🚀 Featured Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Daksh Web Studio** — Websites for local businesses from ₹4,999 — [View the studio](https://muse.ai/s/daksh-web-studio-public-xnxq6xfuxhxr5qxxxf/3BfAGmzK20IyEyKayU9YMFT3yZAlQBpQDxAFMIMVxvg)
+- **ROBOBEAST** — ESP32-S3 robot
+- **SevaSetu** — Civic Complaint Tracker
+- **Sarkari Yojana Finder** — Find government schemes easily
+
+## 🌐 Portfolio
+
+👉 **[daksh-bisht-portfolio.vercel.app](https://daksh-bisht-portfolio.vercel.app/)**
+
+## 📫 Connect with me
+
+- Instagram: **[@bishtis.here](https://www.instagram.com/bishtis.here)**
+
+## 🛠️ Skills
+
+`HTML` `CSS` `JavaScript` `ESP32 / Arduino` `Full-Stack Web Apps`

@@ -4,6 +4,8 @@
 
 > I build websites and apps that solve real problems in India — for local shops, students, and cities.
 
+**✨ 2026–27 Focus:** Building with AI • Full-Stack Web Apps • ESP32 Robots • Helping local India get online
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -18,14 +20,14 @@
 ![Daksh's GitHub stats](https://github-readme-stats.vercel.app/api?username=db22792&show_icons=true&theme=radical)
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=db22792&layout=compact&theme=radical)
 
-## 🔥 What I'm building now
+## 🔥 Now Building
 
 - **Daksh Web Studio** — Websites for local businesses from ₹4,999 — [View the studio](https://muse.ai/s/daksh-web-studio-public-xnxq6xfuxhxr5qxxxf/3BfAGmzK20IyEyKayU9YMFT3yZAlQBpQDxAFMIMVxvg)
 - **ROBOBEAST** — My ESP32-S3 robot 🤖
 - **SevaSetu** — Civic Complaint Tracker 🏙️
 - **Sarkari Yojana Finder** — Find government schemes easily 🇮🇳
 
-## 💼 My Projects
+## 💼 Projects
 
 | Project | What it does | Link |
 | --- | --- | --- |
@@ -35,15 +37,17 @@
 | **Sarkari Yojana Finder** | Find government schemes easily | [sarkari-yojana-finder-public-dakshbisht22792-8018s-projects.vercel.app](https://sarkari-yojana-finder-public-dakshbisht22792-8018s-projects.vercel.app/) |
 | **ROBOBEAST** | ESP32-S3 robot | — |
 
-## 🛠️ Tech I Use
+## 🛠️ Tech Stack 2026
 
-`HTML` `CSS` `JavaScript` `ESP32 / Arduino` `Full-Stack Web Apps` `UI Design`
+`HTML` `CSS` `JavaScript` `ESP32 / Arduino` `Full-Stack Web Apps` `UI Design` `AI-assisted Building`
 
-## 🎯 My Goal
+## 🎯 Goals for 2026–27
 
-Building 2 full-stack projects every day, and helping local businesses get online. 🌐
+- 🚀 Building 2 full-stack projects every day
+- 🏪 Helping local businesses get online
+- 🇮🇳 Shipping projects that solve real problems in India
 
-## 📫 Connect with me
+## 📫 Connect
 
 - 🌐 Portfolio: **[daksh-bisht-portfolio.vercel.app](https://daksh-bisht-portfolio.vercel.app/)**
 - 📸 Instagram: **[@bishtis.here](https://www.instagram.com/bishtis.here)**

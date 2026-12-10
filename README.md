@@ -15,10 +15,12 @@
 ![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-## 📊 My GitHub Stats
+## 📊 At a Glance
 
-![Daksh's GitHub stats](https://github-readme-stats.vercel.app/api?username=db22792&show_icons=true&theme=radical)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=db22792&layout=compact&theme=radical)
+- 📁 **9** public repositories
+- 👥 **2** followers · **2** following
+- 💻 Languages I build in: HTML, JavaScript, TypeScript
+- 🚀 **5** featured projects — see the table below
 
 ## 🔥 Now Building
 
